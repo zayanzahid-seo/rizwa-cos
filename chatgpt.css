@@ -1,0 +1,184 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1b;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #0c1325;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #3984ff;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #c5cbd8;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #3984ff;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.tagline {
+    color: #3984ff;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 75px);
+    max-width: 850px;
+    line-height: 1.15;
+}
+
+.hero h1 span {
+    color: #3984ff;
+}
+
+.description {
+    color: #aab3c5;
+    max-width: 550px;
+    line-height: 1.8;
+    margin: 25px 0;
+}
+
+.hero-btn {
+    background: #3984ff;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #1e63d8;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 20px;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #0c1325;
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+}
+.services {
+    padding: 80px 8%;
+    text-align: center;
+    background: #0b1120;
+}
+
+.services h2 {
+    font-size: 38px;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #aab4c8;
+    margin-bottom: 45px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: #151f35;
+    padding: 35px 25px;
+    width: 260px;
+    border: 1px solid #263957;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    border-color: #1685ff;
+    box-shadow: 0 10px 30px #087cff30;
+}
+
+.service-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #aab4c8;
+    line-height: 1.7;
+}
